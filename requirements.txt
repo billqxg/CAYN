@@ -1,0 +1,9 @@
+clip @ git+https://github.com/openai/CLIP.git
+scipy
+scikit_learn
+natsort
+opencv-python
+pycocotools
+yacs
+iopath
+pandas

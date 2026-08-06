@@ -1,0 +1,14 @@
+MODEL:
+  CLIP_NAME: "RN50x4"
+  VIS_POS_ADAPTER:
+    ENABLED: True
+    REDUCTION: 64
+  USE_ITM: True
+DATASETS:
+  TRAIN: "mltr_train"
+  TEST: "svt"
+INPUT:
+  IMAGE_SIZE: 576
+TEST:
+  K_TEST: 32
+OUTPUT_DIR: "output/vpa_itm_rn50x4"
